@@ -1,6 +1,6 @@
 # Nam Úc Scotch AGS: website (bản rút gọn)
 
-Bản HTML tĩnh của website mới trường Nam Úc Scotch AGS. Bản này chỉ gồm **Trang chủ** và các trang con của hai mục **Giới thiệu** và **Tuyển sinh**.
+Bản HTML tĩnh của website mới trường Nam Úc Scotch AGS, CSS build bằng Tailwind CSS v4. Bản này chỉ gồm **Trang chủ** và các trang con của hai mục **Giới thiệu** và **Tuyển sinh**.
 
 | Mục | Trang | Đường dẫn |
 |---|---|---|
@@ -22,7 +22,7 @@ Các mục menu khác (Chương trình học, Thành tích học sinh, Đời s�
 
 ## Chạy thử
 
-Không cần build và không có dependency. Chỉ cần mở bằng một web server tĩnh bất kỳ, chạy từ thư mục gốc repo:
+Repo đã có sẵn CSS build trong `assets/css/`, nên chỉ cần mở bằng một web server tĩnh bất kỳ, chạy từ thư mục gốc repo:
 
 ```bash
 python3 -m http.server 8000
@@ -32,43 +32,79 @@ Sau đó mở http://localhost:8000. Phải dùng server, không mở thẳng fi
 
 Deploy: đẩy nguyên thư mục lên Vercel, Netlify, GitHub Pages hoặc bất kỳ hosting tĩnh nào. `vercel.json` đã bật `cleanUrls` và cache cho font/ảnh.
 
+## Sửa CSS (Tailwind CSS v4)
+
+CSS được build bằng **Tailwind CSS v4**. Cần Node.js 18 trở lên.
+
+```bash
+npm install
+npm run dev     # tự build lại khi sửa HTML hoặc CSS
+npm run build   # build một lần (minify) ra assets/css/
+```
+
+Sau khi sửa, commit cả file nguồn trong `src/` lẫn file đã build trong `assets/css/`.
+
+| File | Vai trò |
+|---|---|
+| `src/theme.css` | Design token của site dưới dạng `@theme` Tailwind: màu, font, cỡ chữ, bo góc, shadow, breakpoint |
+| `src/tailwind.css` | Cấu hình Tailwind dùng chung: tiền tố `tw:`, thứ tự layer, nguồn quét class |
+| `src/pages/<trang>.css` | CSS của từng trang, nằm trong `@layer components` |
+| `assets/css/<trang>.css` | File đã build và minify, trang HTML link tới file này |
+| `scripts/build-css.mjs` | Build tất cả `src/pages/*.css` |
+
+### Viết class Tailwind trong HTML
+
+Mọi utility đều có **tiền tố `tw:`**:
+
+```html
+<div class="tw:flex tw:flex-col tw:gap-6 tw:lg:flex-row">
+  <h2 class="tw:font-serif tw:text-h2 tw:text-blue-500">Tiêu đề</h2>
+  <a class="tw:rounded-button tw:bg-red-500 tw:px-6 tw:py-3 tw:text-white tw:hover:bg-red-600">Đăng ký</a>
+</div>
+```
+
+- **Tiền tố là bắt buộc.** Site đã có sẵn class trùng tên utility của Tailwind (`container`, `hidden`, `border`, `grid`, `transition`…). Không có tiền tố, Tailwind sẽ đè lên các class này và làm vỡ layout.
+- **Utility `tw:` luôn thắng CSS của site**, vì CSS site nằm ở layer `components`, còn utility nằm ở layer `utilities` phía sau.
+- **Không dùng Preflight** (reset mặc định của Tailwind). Mỗi trang đã có reset riêng ở đầu file CSS, bật Preflight sẽ đổi giao diện.
+- **Token sẵn có:**
+  - Màu: `blue-10…900`, `red-50…900`, `yellow-50…900`, `neutral-0…100`, `talent-gold`, `talent-navy`…
+  - Font: `font-serif` (Scotch Young Serif), `font-sans` (SVN-Apercu Pro).
+  - Cỡ chữ: `text-h1…h6`, `text-14-reg`, `text-16-reg`, `text-18-bold`, `text-bodytext`…
+  - Bo góc: `rounded-input`, `rounded-button`, `rounded-form`, `rounded-feature`, `rounded-pill`.
+  - Shadow: `shadow-card`, `shadow-default`, `shadow-float`.
+- Bảng màu blue/red/yellow/neutral của site **thay hẳn** bảng màu cùng tên của Tailwind, nên `tw:bg-blue-500` luôn là xanh Scotch `#00539F`.
+- **Breakpoint** (mobile-first), khớp media query của site:
+
+  | Tiền tố | Áp dụng từ | Thiết bị |
+  |---|---|---|
+  | (không tiền tố) | 0px | điện thoại |
+  | `tw:sm:` | 601px | tablet |
+  | `tw:md:` | 768px | tablet |
+  | `tw:lg:` | 1025px | desktop |
+  | `tw:xl:` | 1280px | desktop |
+  | `tw:2xl:` | 1440px | desktop |
+
+- Trong file CSS có thể dùng `@apply tw:…`, `--theme(--color-blue-500)` hoặc biến `var(--tw-color-blue-500)`.
+
 ## Cấu trúc
 
 ```
 index.html                     Trang chủ
 <trang>/index.html             Mỗi trang con một thư mục
+src/                           Nguồn CSS (Tailwind) — xem phần trên
+assets/css/                    CSS đã build, mỗi trang một file
 assets/fonts/woff2/            Font thương hiệu (Scotch Young Serif, SVN-Apercu Pro)
 assets/images/                 Ảnh WebP / SVG / PNG, chia theo khu vực và theo trang
 assets/video/                  Video Rising Lion (bản loop cho nền, bản đầy đủ cho popup)
-tailwind/                      Design token cho Tailwind CSS (xem bên dưới)
-vercel.json
+scripts/build-css.mjs          Script build CSS
+package.json, vercel.json
 ```
 
-Mỗi trang là **một file HTML độc lập**: CSS, JS và bộ icon SVG (Mingcute) đều nằm inline trong file. Mở một file là thấy toàn bộ code của trang đó. Các trang được sinh từ cùng một bộ builder, nên phần chung (header, mega menu, footer, form, card, carousel) có class và cấu trúc giống nhau giữa các trang.
-
-- **Màu, font, bo góc, shadow** khai báo bằng biến CSS ở đầu khối `<style>` (`:root { --blue-500: …; --red-500: …; --sans: …; }`).
-- **Breakpoint:** điện thoại ≤600px, tablet 601–1024px, desktop ≥1025px (thêm vài bước phụ ở 768px và 1280px).
+- **CSS hiện có của site** nằm nguyên trong `src/pages/<trang>.css`, đúng thứ tự gốc, để giao diện giữ y hệt. Riêng Trang chủ, Triết lý giáo dục, Scotch College Adelaide và Hội đồng SACE có thêm một khối `<style>` nhỏ ở cuối `<body>`, giữ nguyên vị trí (bọc trong `@layer components`), vì script phía trước nó đo cỡ chữ trước khi khối này áp dụng. Các trang dùng chung bộ class cho header, mega menu, footer, form, card, carousel. Biến màu/font gốc khai báo ở `:root` đầu mỗi file (`--blue-500`, `--red-500`, `--sans`…).
+- **JS** viết thuần, nằm inline cuối mỗi trang: slider, mega menu, menu mobile, carousel, accordion, popup video/ảnh, form. Không dùng thư viện.
+- **Icon:** bộ SVG Mingcute, inline đầu mỗi trang.
 - **Lưới khoảng cách:** bội số của 4px.
-- **JS** viết thuần, không dùng thư viện: slider, mega menu, menu mobile, carousel, accordion, popup video/ảnh, form.
 - **Ảnh:** WebP, có `srcset` cho hero và các ảnh lớn. Ảnh ngoài màn hình đầu dùng `loading="lazy"`.
-
-## Tailwind CSS
-
-Website hiện viết bằng CSS thuần, không dùng Tailwind. Thư mục `tailwind/` chứa **bộ design token của site chuyển sang Tailwind**, để làm trang mới hoặc chuyển dần sang Tailwind mà vẫn đúng màu, chữ và breakpoint:
-
-| File | Dùng cho |
-|---|---|
-| `tailwind/theme.css` | Tailwind **v4** (`@theme`), kèm `@font-face` của font thương hiệu |
-| `tailwind/input.css` | File đầu vào mẫu cho v4 |
-| `tailwind/tailwind.config.js` | Tailwind **v3** |
-
-```bash
-npx @tailwindcss/cli -i tailwind/input.css -o tailwind/output.css   # v4
-```
-
-Một số class có sẵn: `bg-blue-500`, `text-red-500`, `bg-yellow-400`, `text-neutral-30`, `text-talent-gold`, `font-serif` (Scotch Young Serif), `font-sans` (SVN-Apercu Pro), `text-h1`…`text-h6`, `text-16-reg`, `text-18-bold`, `rounded-button`, `rounded-form`, `shadow-card`. Breakpoint: `sm` 601, `md` 768, `lg` 1025 (desktop), `xl` 1280, `2xl` 1440.
-
-Bảng màu blue/red/yellow/neutral của site **thay hẳn** bảng màu mặc định cùng tên của Tailwind, nên `blue-500` luôn là xanh Scotch `#00539F`.
 
 ## Bản quyền
 

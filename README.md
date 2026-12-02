@@ -20,6 +20,28 @@ Bản HTML tĩnh của website mới trường Nam Úc Scotch AGS, CSS build b�
 
 Các mục menu khác (Chương trình học, Thành tích học sinh, Đời sống học đường, Tin tức & Sự kiện) vẫn có trên menu, nhưng link trỏ về `#` vì các trang đó không nằm trong bản này.
 
+## Styleguide (chỉ để tham khảo)
+
+> **Lưu ý:** `styleguide.html` và thư mục `design-system/` **chỉ để xem và hiểu design system**. Chúng **không phải một trang của website** và **không cần làm/code lên web**.
+
+`styleguide.html` (mở tại http://localhost:8000/styleguide.html) trình bày bộ design system của site, gồm:
+- logo, màu, typography, layout, icon;
+- thư viện component kèm demo, thông số và trạng thái;
+- quy tắc accessibility và hướng dẫn dùng.
+
+Thư mục `design-system/` chứa tài liệu mà styleguide link tới:
+
+| Đường dẫn | Nội dung |
+|---|---|
+| `design-system/tokens/*.json` | Token: màu, typography, spacing, radius, shadow, breakpoint |
+| `design-system/components/*.md` | Spec từng component |
+| `design-system/css/` | CSS tách theo component, để tham khảo |
+| `design-system/scotch-ags-design-system.zip` | Toàn bộ bộ tài liệu, gói để tải về |
+
+Khi code, dùng CSS thật của site trong `src/` (xem phần **Sửa CSS** bên dưới). Không lấy CSS của styleguide.
+
+Một số demo trong styleguide vốn nhúng từ các trang không có trong bản rút gọn này (Bậc Tiểu học, THPT, Hoạt động ngoại khóa, Lộ trình học tập). Ở những chỗ đó, styleguide hiện một ô ghi chú thay cho demo.
+
 ## Chạy thử
 
 Repo đã có sẵn CSS build trong `assets/css/`, nên chỉ cần mở bằng một web server tĩnh bất kỳ, chạy từ thư mục gốc repo:
@@ -97,6 +119,8 @@ assets/fonts/woff2/            Font thương hiệu (Scotch Young Serif, SVN-Ape
 assets/images/                 Ảnh WebP / SVG / PNG, chia theo khu vực và theo trang
 assets/video/                  Video Rising Lion (bản loop cho nền, bản đầy đủ cho popup)
 scripts/build-css.mjs          Script build CSS
+styleguide.html                Styleguide: chỉ để tham khảo design system, không phải trang web
+design-system/                 Tài liệu design system (token, spec, CSS component): chỉ để tham khảo
 package.json, vercel.json
 ```
 

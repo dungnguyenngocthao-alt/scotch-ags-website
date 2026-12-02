@@ -1,0 +1,240 @@
+{
+  "$schema": "Scotch AGS color tokens — Figma-verified where noted, else observed on the live site",
+  "$note": "All values read from FILL styles in the Figma library \"Scotch AGS 2024\" via importStyleByKeyAsync on 2026-10-09. The colors previously listed as unconfirmed are real styles: gold #FFCA38 = Yellow/orange-500, #003B71 = Blue/blue-700, #002E57 = Blue/blue-800, #E6EEF5 = Blue/blue-50.",
+  "figma": {
+    "Blue/blue-10": {
+      "value": "#F7FCFF"
+    },
+    "Blue/blue-25": {
+      "value": "#F2F8FB"
+    },
+    "Blue/blue-50": {
+      "value": "#E6EEF5"
+    },
+    "Blue/blue-100": {
+      "value": "#B0CAE1"
+    },
+    "Blue/blue-200": {
+      "value": "#8AB0D3",
+      "use": "Light muted blue — input field borders and placeholder text on the navy lead-capture form card"
+    },
+    "Blue/blue-300": {
+      "value": "#548CBF"
+    },
+    "Blue/blue-400": {
+      "value": "#3375B2"
+    },
+    "Blue/blue-500": {
+      "value": "#00539F",
+      "use": "Primary brand navy — sticky header, headings, nav links, ghost-button fill/border"
+    },
+    "Blue/blue-600": {
+      "value": "#004C91"
+    },
+    "Blue/blue-700": {
+      "value": "#003B71"
+    },
+    "Blue/blue-800": {
+      "value": "#002E57"
+    },
+    "Blue/blue-900": {
+      "value": "#002343",
+      "use": "Darkest navy — footer background. Found on the footer component; resolves one of the three previously-unconfirmed 'navy-deep' shades seen on the live site."
+    },
+    "Red/red-50": {
+      "value": "#FDE8EC"
+    },
+    "Red/red-100": {
+      "value": "#F9B8C4"
+    },
+    "Red/red-200": {
+      "value": "#F795A8"
+    },
+    "Red/red-300": {
+      "value": "#F36580"
+    },
+    "Red/red-400": {
+      "value": "#F14767"
+    },
+    "Red/red-500": {
+      "value": "#ED1941",
+      "use": "Secondary bright-red accent — one-off use on the homepage Hero CTA ('XEM CHI TIẾT') and the header's 'Tuyển sinh' utility button"
+    },
+    "Red/red-600": {
+      "value": "#D8173B",
+      "use": "Primary CTA/button background — confirmed identical on Button/Primary Default and Hover states"
+    },
+    "Red/red-700": {
+      "value": "#A8122E"
+    },
+    "Red/red-800": {
+      "value": "#820E24"
+    },
+    "Red/red-900": {
+      "value": "#640B1B"
+    },
+    "Yellow/orange-50": {
+      "value": "#FFFAEB"
+    },
+    "Yellow/orange-100": {
+      "value": "#FFEFC1"
+    },
+    "Yellow/orange-200": {
+      "value": "#FFE7A3"
+    },
+    "Yellow/orange-300": {
+      "value": "#FFDB7A"
+    },
+    "Yellow/orange-400": {
+      "value": "#FFD560"
+    },
+    "Yellow/orange-500": {
+      "value": "#FFCA38",
+      "use": "Button hover background (label Blue/blue-500, 5.02:1); decorative dot in section-header divider"
+    },
+    "Yellow/orange-600": {
+      "value": "#E8B833"
+    },
+    "Yellow/orange-700": {
+      "value": "#B58F28"
+    },
+    "Yellow/orange-800": {
+      "value": "#8C6F1F"
+    },
+    "Yellow/orange-900": {
+      "value": "#6B5518"
+    },
+    "Neutral/0": {
+      "value": "#000000"
+    },
+    "Neutral/10": {
+      "value": "#1A1C1E",
+      "use": "Body text (a soft near-black, not pure black)"
+    },
+    "Neutral/20": {
+      "value": "#2F3033"
+    },
+    "Neutral/25": {
+      "value": "#3A3B3E",
+      "use": "Secondary text / eyebrow labels"
+    },
+    "Neutral/30": {
+      "value": "#45474A"
+    },
+    "Neutral/35": {
+      "value": "#515255"
+    },
+    "Neutral/40": {
+      "value": "#5D5E61"
+    },
+    "Neutral/50": {
+      "value": "#76777A",
+      "use": "Muted text — captions, meta text"
+    },
+    "Neutral/60": {
+      "value": "#909194"
+    },
+    "Neutral/70": {
+      "value": "#AAABAE"
+    },
+    "Neutral/80": {
+      "value": "#C6C6C9"
+    },
+    "Neutral/90": {
+      "value": "#E2E2E5"
+    },
+    "Neutral/95": {
+      "value": "#F0F0F4"
+    },
+    "Neutral/98": {
+      "value": "#F9F9FC",
+      "use": "Off-white surface"
+    },
+    "Neutral/100": {
+      "value": "#FFFFFF",
+      "use": "Base canvas + reversed text on navy/crimson surfaces"
+    },
+    "SCotch Blue 2": {
+      "value": "#0056A5",
+      "use": "Standalone style in the library, no confirmed use yet"
+    }
+  },
+  "gradients": {
+    "Gradient-1": {
+      "type": "linear",
+      "css": "linear-gradient(180deg, #00539F 0%, #003769 100%)",
+      "stops": [
+        {
+          "position": 0,
+          "color": "#00539F"
+        },
+        {
+          "position": 1,
+          "color": "#003769"
+        }
+      ],
+      "note": "Top to bottom. End stop #003769 has no own style (sits between Blue/blue-700 and Blue/blue-800)."
+    },
+    "Gradient-2": {
+      "type": "linear",
+      "css": "var(--gradient-2): linear-gradient(180deg, #00539F 0%, … oklab-eased …, #122A5A 70%, #122A5A 100%)",
+      "stops": [
+        {
+          "position": 0,
+          "color": "#00539F"
+        },
+        {
+          "position": 0.14,
+          "color": "#044F98"
+        },
+        {
+          "position": 0.28,
+          "color": "#0C4486"
+        },
+        {
+          "position": 0.42,
+          "color": "#113871"
+        },
+        {
+          "position": 0.56,
+          "color": "#122E61"
+        },
+        {
+          "position": 0.7,
+          "color": "#122A5A"
+        },
+        {
+          "position": 1,
+          "color": "#122A5A"
+        }
+      ],
+      "note": "Hero xanh — top to bottom, mixed in oklab with an ease (colour change sits in the top 70%, then holds #122A5A). Used by the blue-gradient sub-page banner (.th-lead / .tl-intro) and the news-detail hero (.tb-hero). End stop = AGS Talent/navy-dark #122A5A."
+    }
+  },
+  "unlinkedInstance": {
+    "$note": "A raw hex fill found directly on a component instance rather than bound to a named Figma color style. Functionally identical to a real token but not wired to one in the source file — worth rebinding if editing that component.",
+    "header-admission-button-fill": {
+      "value": "#ED1941",
+      "matchesToken": "Red/red-500",
+      "use": "The header's 'Tuyển sinh' utility button uses this as a raw fill, not a linked style, even though it's the same value as Red/red-500."
+    }
+  },
+  "agsTalent": {
+    "$note": "AGS Talent programme colours, read from scotch-ags.edu.vn/tuyen-sinh-ags-talent/ (landing CSS --yellow / --blue) on 2026-11-16. Use only inside AGS Talent blocks.",
+    "AGS Talent/gold": {
+      "value": "#E8A422",
+      "css": "--talent-gold",
+      "use": "Bronze-gold type, eyebrow, accents and icons on the AGS Talent navy (4.57:1 on #214181, 6.49:1 on #122A5A)"
+    },
+    "AGS Talent/navy": {
+      "value": "#214181",
+      "css": "--talent-navy",
+      "use": "AGS Talent band background (gradient bottom)"
+    },
+    "AGS Talent/navy-dark": {
+      "value": "#122A5A",
+      "css": "--talent-navy-dark",
+      "use": "AGS Talent band gradient top; text on gold cards"
+    }
+  }
+}

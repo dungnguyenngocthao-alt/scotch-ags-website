@@ -1,0 +1,10 @@
+{
+  "$schema": "Scotch AGS breakpoints",
+  "$note": "Tablet = 1024px confirmed by the design team (2026-10-09). Mobile 375 and desktop 1440 remain unconfirmed conventional defaults — verify against Figma frames before relying on them.",
+  "unit": "px",
+  "scale": {
+    "mobile": 375,
+    "tablet": 1024,
+    "desktop": 1440
+  }
+}

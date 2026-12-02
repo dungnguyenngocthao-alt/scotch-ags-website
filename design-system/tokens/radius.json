@@ -1,0 +1,84 @@
+{
+  "$schema": "Scotch AGS radius — Figma-verified where noted, else observed on the live site",
+  "$note": "No single defined scale (no named 'radius.xs/sm/md...' variables were found), but real Figma-confirmed px values now form a usable progression: 4 / 8 / 16 / 24. Live-site-only values (button-default range, pill, card range, circle) haven't been individually cross-checked against Figma and may not match exactly.",
+  "unit": "px",
+  "figma": {
+    "input": {
+      "value": 4,
+      "use": "Text input fields — lead-form.md",
+      "source": "node 12061:9426"
+    },
+    "button": {
+      "value": 8,
+      "use": "Button component, Roundness=Default — button.md",
+      "source": "node 7:2416 metadata + header CTA instances"
+    },
+    "news-card": {
+      "value": 8,
+      "use": "News card outer radius — news-card.md",
+      "source": "node 1241:24577"
+    },
+    "lead-form-card": {
+      "value": 16,
+      "use": "Lead-capture CTA card overlapping the footer — lead-form.md",
+      "source": "node 12061:9426"
+    },
+    "feature-card": {
+      "value": 24,
+      "use": "USP feature card image — feature-card.md",
+      "source": "node 12061:9004"
+    }
+  },
+  "observedOnly": {
+    "$note": "From the live site's computed styles; not individually cross-checked against a specific Figma node this pass.",
+    "button-pill": {
+      "value": 99,
+      "use": "Fully rounded pill buttons — matches Figma's Button Size=Pill variant conceptually, exact Figma px not confirmed"
+    },
+    "card-range": {
+      "value": "20-30",
+      "use": "Other large soft-rounded cards on the live site, close to but not identical to the confirmed feature-card value of 24"
+    },
+    "circle": {
+      "value": "50%",
+      "use": "Icon buttons, avatars"
+    }
+  },
+  "system": {
+    "$note": "Card system in use on every page (styleguide › Layout › Card · bo góc, viền, bóng; CSS: css/scotch-ags.css, CARD_CSS). Overrides the observedOnly values above.",
+    "L": {
+      "token": "--r-feature",
+      "desktop": 24,
+      "tablet_max1024": 20,
+      "mobile_max600": 16,
+      "use": "Large cards and big media frames: hero frame, grade bar, welcome video, 4 điều cards, level cards, testimonial, Đời sống tiles, featured news image, forms, campus cards, Lắng nghe highlight"
+    },
+    "M": {
+      "token": "--r-form",
+      "desktop": 16,
+      "tablet_max1024": 16,
+      "mobile_max600": 16,
+      "use": "Regular cards, small media, panels, mega menu, accordion, link cards, choice tiles, overlay photo / video"
+    },
+    "S": {
+      "token": "--r-button",
+      "value": 8,
+      "use": "Small tiles and boxes nested in a card (news date, certificate, notes, tables), buttons"
+    },
+    "nested": {
+      "rule": "inner radius = outer radius − gap to the edge (min 4)",
+      "examples": "hero slider in its frame: 24−12=12 · 20−8=12 · 16−8=8"
+    },
+    "input": {
+      "token": "--r-input",
+      "value": 4
+    },
+    "pill": {
+      "token": "--r-pill",
+      "value": 99
+    },
+    "circle": {
+      "value": "50%"
+    }
+  }
+}

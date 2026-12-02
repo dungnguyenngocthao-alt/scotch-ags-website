@@ -1,0 +1,63 @@
+{
+  "$schema": "Scotch AGS spacing — observed on the live site only (Figma spacing variables were not checked this pass)",
+  "$note": "No single consistent scale was found — this is page-builder-authored spacing (WordPress/Flatsome, hand-set per block), not a token-driven system. Values below are the recurring clusters found, not a defined scale to snap to.",
+  "unit": "px",
+  "sectionPaddingCluster": {
+    "common": 48,
+    "outlier-large": 80,
+    "tight": 30
+  },
+  "notes": [
+    "A recurring negative margin of -60px was found — a page-builder overlap trick (e.g. a stat block pulled up over the section above), not a spacing token.",
+    "No margin scale emerged beyond the 30/48/80px cluster."
+  ],
+  "sectionPadding": {
+    "$note": "Section top / bottom padding (styleguide › Layout › Section padding)",
+    "subPages": {
+      "desktop": 40,
+      "tablet_601_1024": 40,
+      "mobile_max600": "≤24"
+    },
+    "homepage": "own rhythm (48 / 64 / 80)",
+    "sides": {
+      "desktop": 40,
+      "tablet": 40,
+      "mobile": 16
+    },
+    "flush": "a section on a same-colour neighbour keeps 0 at the shared edge"
+  },
+  "grid": {
+    "base": 4,
+    "rule": "padding, margin, gap (row/column), inset/top/right/bottom/left used for layout, scroll-margin/padding: multiples of 4 only",
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      96,
+      120
+    ],
+    "exceptions": "border widths (1–2px) and -1px margins compensating a border, focus outline / outline-offset (2–3px), line-height, font sizes, icon sizes (16/18/20/24)",
+    "notAllowed": [
+      2,
+      5,
+      6,
+      10,
+      14,
+      18,
+      22,
+      30
+    ],
+    "source": "styleguide › Layout › Spacing · lưới 4"
+  }
+}

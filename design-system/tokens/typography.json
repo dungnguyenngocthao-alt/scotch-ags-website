@@ -1,0 +1,44 @@
+{
+  "$schema": "Scotch AGS typography tokens — Figma-verified via get_design_context, style-footer matched",
+  "fontFamily": {
+    "headings": "Scotch Young Serif",
+    "body": "SVN-Apercu Pro"
+  },
+  "headings": {
+    "$note": "One naming quirk: H1's Figma style is literally named 'Heading/H1' (no '-Serif'), while H2-H6 are all 'Heading-Serif/H2' through 'Heading-Serif/H6'. All six share Regular/400 style and 1.3 line-height.",
+    "Heading/H1":      { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 48, "lineHeight": 1.3 },
+    "Heading-Serif/H2": { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 40, "lineHeight": 1.3 },
+    "Heading-Serif/H3": { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 32, "lineHeight": 1.3 },
+    "Heading-Serif/H4": { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 28, "lineHeight": 1.3 },
+    "Heading-Serif/H5": { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 24, "lineHeight": 1.3 },
+    "Heading-Serif/H6": { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 18, "lineHeight": 1.3 }
+  },
+  "body": {
+    "$note": "The '-reg'/'-bold' suffixes are not a reliable weight indicator: Body/14-reg and Body/24-reg are weight 400 (Regular), while Body/16-reg and Body/18-reg are weight 300 (Light) despite the same '-reg' suffix. Nor is '-bold' one weight: Body/14-bold is 700 (Bold) but Body/18-bold and Body/16-bold are 500 (Medium) — check each token's actual weight rather than assuming from its name. Body text defaulting to Light (300) at 16-18px is a deliberate, consistent choice, confirmed both in Figma and as the single most common weight on the live page.",
+    "Body/24-bold":    { "fontWeight": 700, "fontStyle": "Bold", "fontSize": 24, "lineHeight": 1.5, "$note": "Added 2026-10-22 as a site style (not in the source Figma file): FAQ topic titles on /cau-hoi-thuong-gap/; 20px at ≤600." },
+    "Body/24-reg":     { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 24, "lineHeight": 1.5 },
+    "Body/20-bold":    { "fontWeight": null, "fontStyle": null, "fontSize": 20, "lineHeight": null, "$note": "Size confirmed only — no clean style-footer match found for weight/line-height." },
+    "Body/18-bold":    { "fontWeight": 500, "fontStyle": "Medium", "fontSize": 18, "lineHeight": 1.35 },
+    "Body/18-reg":     { "fontWeight": 300, "fontStyle": "Light", "fontSize": 18, "lineHeight": 1.4 },
+    "Common/Bodytext": { "fontWeight": 300, "fontStyle": "Light", "fontSize": 18, "lineHeight": 1.5, "$note": "Same size/weight as Body/18-reg but a different line-height (1.5 vs 1.4) — a distinct style, not interchangeable." },
+    "Body/16-bold":    { "fontWeight": 500, "fontStyle": "Medium", "fontSize": 16, "lineHeight": 1.5, "$note": "Found on the footer/lead-form components (column sub-headings, field labels)." },
+    "Body/16-reg":     { "fontWeight": 300, "fontStyle": "Light", "fontSize": 16, "lineHeight": 1.5 },
+    "Body/14-bold":    { "fontWeight": 700, "fontStyle": "Bold", "fontSize": 14, "lineHeight": 1.5, "$note": "Found on the footer component (social/contact icon-row labels). Actually Bold/700, unlike the other '-bold' tokens which are Medium/500." },
+    "Body/14-reg":     { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 14, "lineHeight": 1.5 },
+    "Common/Caption":  { "fontWeight": 400, "fontStyle": "Regular", "fontSize": 16, "lineHeight": 1.0, "$note": "Found on the lead-form's input placeholder text. Same size as Body/16-reg but Regular/400 weight (not Light/300) and tight line-height (100%, not 1.5) — a distinct style for compact UI text, not a body-copy substitute." }
+  },
+  "notFound": {
+    "$note": "Actively searched for and not found in the source Figma file — recorded so the gap isn't rediscovered from scratch.",
+    "Body/24-bold": "Not in the source Figma file (every 24px-ish bold instance sampled was Heading-Serif/H5 or ad-hoc text). Since 2026-10-22 it is defined as a site style — see body → Body/24-bold."
+  },
+  "observedOnly": {
+    "$note": "Recorded from the live website; not found as named Figma text styles in the components sampled (likely set per-instance rather than through a shared style).",
+    "nav-label":  { "fontFamily": "SVN-Apercu Pro", "fontSize": "14-16px", "fontWeight": "600-700", "case": "UPPERCASE", "$discrepancy": "The Figma header component itself (see components/header.md) sets its nav items in Scotch Young Serif Regular 14px instead — a genuine difference between the Figma source and the live build's computed styles, not reconciled here." },
+    "button-label": { "fontFamily": "SVN-Apercu Pro", "fontSize": "~16px", "fontWeight": "600-700", "case": "UPPERCASE" }
+  },
+  "unlinkedInstance": {
+    "$note": "Font/size set directly on a Figma instance rather than bound to a named text style.",
+    "header-nav-item": { "fontFamily": "Scotch Young Serif", "fontStyle": "Regular", "fontSize": 14, "lineHeight": 1.3, "use": "The header component's sticky nav row — see components/header.md" }
+  },
+  "$implementationNote": "On the live WordPress site, computed sizes often render as fractional values (16.2px, 14.4px, 21.6px...) — the round Figma sizes above each multiplied by ~0.9 by a theme-level font-scale setting. Build from the round Figma numbers, not the fractional computed output."
+}

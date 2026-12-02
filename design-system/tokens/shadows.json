@@ -1,0 +1,50 @@
+{
+  "$schema": "Scotch AGS elevation tokens",
+  "figma": {
+    "shadow-default": {
+      "css": "0px 8px 24px rgba(4,42,97,0.08)",
+      "layers": [
+        {
+          "x": 0,
+          "y": 8,
+          "blur": 24,
+          "spread": 0,
+          "color": "#042A6114"
+        }
+      ],
+      "use": "Found on the 'News' card component. Notably a navy-tinted shadow (~8% opacity), not neutral black.",
+      "source": "Figma get_design_context, node 1241:24577"
+    }
+  },
+  "observedOnly": {
+    "$note": "Found on the live site's computed styles; not confirmed as named Figma effect styles.",
+    "card": {
+      "css": "0px 8px 24px rgba(0,0,0,0.05)",
+      "use": "Card-elevation shadow on the 'Vì sao chọn...' feature cards"
+    },
+    "small-ui": {
+      "css": "0px 0px 10px rgba(0,0,0,0.1)",
+      "use": "Tighter shadow on smaller UI chrome (buttons, spinners)"
+    }
+  },
+  "system": {
+    "$note": "Three shadow levels in use on every page (styleguide › Layout › Card). Overrides the observedOnly values above.",
+    "card": {
+      "token": "--shadow-card",
+      "css": "0px 4px 14px rgba(0,35,67,0.06)",
+      "use": "White bordered card at rest"
+    },
+    "default": {
+      "token": "--shadow-default",
+      "css": "0px 8px 24px rgba(4,42,97,0.08)",
+      "use": "Hover of a white card; raised video / image"
+    },
+    "float": {
+      "token": "--shadow-float",
+      "css": "0px 20px 48px rgba(0,35,67,0.16)",
+      "use": "Over a photo or a section edge: hero frame, grade bar, footer form, labels on photos; hover of coloured / photo cards (+ lift 4px)"
+    },
+    "none": "Photos, coloured cards, cards on dark sections. Exception: the certificate keeps its paper shadow.",
+    "border": "White card on a white / light section: 1px Blue/blue-50 (#E6EEF5); coloured, photo and dark-section cards: no border"
+  }
+}

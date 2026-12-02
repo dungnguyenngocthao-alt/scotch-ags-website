@@ -1,0 +1,3 @@
+/* Tailwind v4 entry: npx @tailwindcss/cli -i tailwind/input.css -o tailwind/output.css */
+@import "tailwindcss";
+@import "./theme.css";

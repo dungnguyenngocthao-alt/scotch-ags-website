@@ -422,6 +422,12 @@
       if (!en.isIntersecting) return; io.unobserve(en.target);
       en.target.querySelectorAll('.rv').forEach(e => e.classList.add('is-rv'));
     }), {rootMargin: '0px 0px -12% 0px', threshold: 0});
+    const hero = !document.body.classList.contains('p-sub') && !document.body.classList.contains('v-full') && document.querySelector('section.hero:not(.hero--video)');
+    if (hero) {
+      const hItems = [hero.querySelector('.hero-frame'), hero.querySelector('.grade-bar__intro'), ...hero.querySelectorAll('.grade-card')].filter(Boolean);
+      hItems.forEach((e, i) => { e.classList.add('rv'); if (i === 0) e.classList.add('rv--zoom'); e.style.setProperty('--rv-d', (i ? 200 + i * 70 : 0) + 'ms'); e.classList.add('is-rv'); });
+      const hf0 = hItems[0], hfDone = ev => { if (ev.target !== hf0) return; hf0.classList.remove('rv', 'rv--zoom', 'is-rv'); hf0.removeEventListener('animationend', hfDone); }; if (hf0) hf0.addEventListener('animationend', hfDone);   /* hand the frame's scale back to the scroll scrub */
+    }
     SECS.forEach(sel => {
       const sec = document.querySelector(sel); if (!sec) return;
       const wrap = sec.querySelector(':scope > .container, :scope > .unis > .container') || sec;   /* Điểm đến đại học: the navy band stays, its title + slider rise */
@@ -453,15 +459,15 @@
   }
   const hFrame = document.querySelector('.hero-frame');
   if (hFrame && !reduceM && !document.body.classList.contains('v-full')) {
-    const col = document.querySelector('#gioi-thieu > .container');
+    const col = document.querySelector('#gioi-thieu > .container'), hImgs = [...hFrame.querySelectorAll('.hero-slide img')];
     let hRaf = 0;
     const hShrink = () => {
       hRaf = 0;
-      if (window.innerWidth <= 1024) { hFrame.style.removeProperty('scale'); return; }
       const cs = getComputedStyle(col), target = col.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-      const w = hFrame.offsetWidth, end = Math.min(1, target / w);
+      const w = hFrame.offsetWidth, end = window.innerWidth <= 1024 ? .94 : Math.min(1, target / w);   /* tablet / phone: the frame already fills the column, so it eases to 94% (user 2026-12-03: hero scroll trigger) */
       const t = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * .5))), e = 1 - Math.pow(1 - t, 3);
       hFrame.style.scale = (1 - (1 - end) * e).toFixed(4);
+      hImgs.forEach(i => { i.style.scale = (1 + .06 * e).toFixed(4); });   /* and the photo zooms in 6% inside it (the slider clips it) */
     };
     const hKick = () => { if (!hRaf) hRaf = requestAnimationFrame(hShrink); };
     window.addEventListener('scroll', hKick, {passive: true}); window.addEventListener('resize', hKick); hShrink();

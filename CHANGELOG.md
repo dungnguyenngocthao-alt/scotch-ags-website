@@ -2,6 +2,25 @@
 
 Ghi lại những gì thay đổi qua mỗi lần cập nhật repo, để dev biết cần cập nhật gì khi đã lấy code bản trước. Mới nhất ở trên cùng.
 
+## 2026-12-03 (3): hero trang chủ có scroll trigger
+
+Chỉ đổi JS inline cuối trang (đoạn script dùng chung), không đổi CSS hay HTML.
+
+- **Trang chủ, khi vào trang:** banner (`.hero-frame`) nổi lên từ trạng thái hơi thu nhỏ (`rv rv--zoom`). Sau đó `.grade-bar__intro` và 3 thẻ `.grade-card` lần lượt nổi lên (`rv`), mỗi khối trễ hơn khối trước 70ms. Khi animation của banner chạy xong, JS gỡ các class `rv` khỏi banner để phần scroll scrub điều khiển `scale`.
+- **Trang chủ, khi cuộn:**
+  - Desktop (>1024): banner thu về bề rộng cột như trước.
+  - Tablet và mobile (≤1024): banner thu về 94% (trước đây không có hiệu ứng).
+  - Ở mọi khổ, ảnh trong banner zoom 1 → 1.06 theo nửa màn hình cuộn đầu tiên.
+  - Bỏ qua khi người dùng bật `prefers-reduced-motion`.
+- **18 trang còn lại:** chỉ đổi chữ trong đoạn script dùng chung, cách hoạt động không đổi.
+
+## 2026-12-03 (2): sửa theo audit consistent-ui (19 trang)
+
+- Padding, margin và gap lệch lưới 4px được làm tròn về bội số 4 gần nhất; `999px` đổi sang `var(--r-pill)`.
+- Nhãn menu "Tuyển sinh & Nhập học"; footer "Học phí & Học bổng".
+- Thêm thẻ Open Graph / Twitter trên mọi trang. `og:url` dùng `https://scotch-ags.vercel.app`, đổi khi có domain thật.
+- Mobile: khoảng dưới phần giới thiệu trang Tuyển sinh giảm từ 40 xuống 24px.
+
 ## 2026-12-03: thêm mục Chương trình học
 
 ### Trang mới (6 trang)

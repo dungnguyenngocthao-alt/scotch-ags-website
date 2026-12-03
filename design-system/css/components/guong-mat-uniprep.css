@@ -32,13 +32,13 @@ body.p-sub main > section#uniprep.lh-uni{background:radial-gradient(700px 420px 
 .lh-uni__slide.is-pre{opacity:0;transform:translateX(calc(var(--dir,1) * 32px));transition:none}
 .lh-uni__track.is-paging .lh-uni__slide{will-change:opacity,transform}
 .lh-offer{display:flex;flex-direction:column;width:100%;min-width:0;border-radius:var(--r-form);background:#fff;box-shadow:0 12px 28px rgba(0,20,45,.28);transition:transform .6s cubic-bezier(.22,1,.36,1),box-shadow .6s cubic-bezier(.22,1,.36,1)}
-.lh-offer__media{position:relative;isolation:isolate;aspect-ratio:1/1;margin:10px 10px 0;border-radius:calc(var(--r-form) - 4px);overflow:hidden;
+.lh-offer__media{position:relative;isolation:isolate;aspect-ratio:1/1;margin:12px 12px 0;border-radius:calc(var(--r-form) - 4px);overflow:hidden;
   background:linear-gradient(180deg,var(--blue-50) 0%,var(--blue-100) 100%)}
 .lh-offer__media::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,35,67,0) 50%,rgba(0,35,67,.82) 100%)}
-.lh-offer__media figcaption{position:absolute;z-index:2;left:12px;right:12px;bottom:14px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
-.lh-offer__media .rawr-card__name{max-width:100%;padding:4px 14px;border-radius:16px;text-wrap:balance}
+.lh-offer__media figcaption{position:absolute;z-index:2;left:12px;right:12px;bottom:14px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.lh-offer__media .rawr-card__name{max-width:100%;padding:4px 16px;border-radius:16px;text-wrap:balance}
 .lh-offer__media img{position:absolute;left:50%;bottom:0;height:90%;width:auto;max-width:none;transform:translateX(-50%);transform-origin:50% 100%;transition:transform .9s cubic-bezier(.22,1,.36,1);backface-visibility:hidden}
-.lh-offer__body{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:12px 16px 14px}
+.lh-offer__body{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:12px 16px 16px}
 .lh-offer__uni{display:flex;align-items:flex-start;gap:12px}
 .lh-offer__ic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue-500);color:#fff;box-shadow:none}
 .lh-offer__ic .i{width:20px;height:20px}

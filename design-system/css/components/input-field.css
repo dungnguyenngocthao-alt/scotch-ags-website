@@ -83,7 +83,4 @@
   #ags-home-popup .form-card__submit::after, #ags-home-popup .field.is-invalid .control { animation: none; }
 }
 body.p-sub .lead--light .consent,body.p-sub .lead--light .consent span,body.p-sub .lead--light .consent a{font-size:16px;line-height:1.5}
-@media(max-width:600px){
-  .field-row,.sf-grid,.sf-list--2col{grid-template-columns:1fr}
-}
 @keyframes agsHpShake { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }

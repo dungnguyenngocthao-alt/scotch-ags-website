@@ -14,7 +14,7 @@
   "sectionPadding": {
     "$note": "Section top / bottom padding (styleguide › Layout › Section padding)",
     "subPages": {
-      "desktop": 40,
+      "desktop": 56,
       "tablet_601_1024": 40,
       "mobile_max600": "≤24"
     },

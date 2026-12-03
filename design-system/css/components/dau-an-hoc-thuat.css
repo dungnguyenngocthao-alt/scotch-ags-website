@@ -171,12 +171,6 @@ body .achievements{border-radius:0}
   body:not(.p-sub) .achievements .stat-card__num sup{font-size:28px}
   body:not(.p-sub) .achievements .hero-stat__label,body:not(.p-sub) .achievements .stat-card__label{font-size:18px}
 }
-@media(max-width:600px){
-  .why-grid,.outcome-grid,.quote-grid,.news-row,.awards__row,.philo__sets,.q6,.achievements__row{grid-template-columns:1fr}
-  .achievements__row{grid-template-columns:1fr 1fr}
-  .stat-card{min-height:150px;padding:20px;gap:12px}
-  .stat-card__label{max-width:none}
-}
 @media (max-width:767px){
   #diem-den .up-stats .stat-card{flex-direction:row;align-items:center;gap:16px;padding:16px 20px}
   #diem-den .up-stats .stat-card + .stat-card{border-left:0;border-top:2px solid rgba(255,255,255,.25)}

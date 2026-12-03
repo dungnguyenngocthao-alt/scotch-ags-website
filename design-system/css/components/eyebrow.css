@@ -72,9 +72,6 @@
 }
 #radi-rahi .eyebrow{color:#E8A422}
 #chan-dung .tp-values__head .eyebrow{color:#E8A422;margin:0 0 8px}
-@media(max-width:600px){
-  .rlv__intro > p:not(.eyebrow){display:none}
-}
 .tq-campus__info .eyebrow{margin-bottom:8px}
 .br-camp__body .eyebrow{margin-bottom:8px}
 .cca-card__no.eyebrow{margin:0}

@@ -45,7 +45,7 @@
 .cca-gal__count{font-size:16px;font-weight:300;letter-spacing:.04em}
 .cca-gal__count b{font-weight:700}
 .cca-gal__arrows{display:flex;gap:8px}
-.cca-gal__thumbs{--vis:6;--tg:12px;display:flex;gap:var(--tg);margin:0;padding:4px 6px;scroll-padding-inline:6px;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.cca-gal__thumbs{--vis:6;--tg:12px;display:flex;gap:var(--tg);margin:0;padding:4px 8px;scroll-padding-inline:6px;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
 .cca-gal__thumbs::-webkit-scrollbar{display:none}
 .cca-gal__thumbs li{flex:0 0 calc((100% - (var(--vis) - 1) * var(--tg)) / var(--vis));scroll-snap-align:start}
 .cca-gal__strip{position:relative}
@@ -73,7 +73,7 @@
 .cca-card__g{margin-top:24px}
 .cca-card__g h4{margin:0 0 8px;font-size:14px;font-weight:700;line-height:1.5;color:var(--blue-900)}
 .cca-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.cca-chips li{padding:4px 12px;border-radius:999px;background:var(--blue-500);color:#fff;font-size:14px;font-weight:400;line-height:1.5}
+.cca-chips li{padding:4px 12px;border-radius:var(--r-pill);background:var(--blue-500);color:#fff;font-size:14px;font-weight:400;line-height:1.5}
 .cca-chips--soft li{background:var(--blue-50);color:var(--blue-500)}
 .cca-chips--line li{background:transparent;box-shadow:inset 0 0 0 1px var(--blue-500);color:var(--blue-500)}
 .cca-chips--sun li{background:var(--blue-500);color:#fff}

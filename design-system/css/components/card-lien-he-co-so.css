@@ -15,7 +15,7 @@
 .br-camp__addr{display:flex;align-items:flex-start;gap:8px;margin-top:8px;font-size:16px;font-weight:300;line-height:1.5;color:var(--neutral-25)}
 .br-camp__addr .i,.br-camp__row .i{flex:none;width:20px;height:20px;margin-top:2px;color:var(--red-600)}
 .br-camp__rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;width:100%}
-.br-camp__lab{margin-bottom:6px;font-size:14px;font-weight:700;line-height:1.5;text-transform:uppercase;color:var(--blue-900)}
+.br-camp__lab{margin-bottom:8px;font-size:14px;font-weight:700;line-height:1.5;text-transform:uppercase;color:var(--blue-900)}
 .br-camp__row p:not(.br-camp__lab){display:flex;align-items:flex-start;gap:8px;font-size:16px;line-height:1.5;overflow-wrap:break-word}
 .br-camp__row p + p{margin-top:4px}
 .br-camp__row a{color:var(--neutral-10);text-decoration:none}

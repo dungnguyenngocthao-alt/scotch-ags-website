@@ -231,11 +231,3 @@ body :is(.grade-card,.hero-stat,.stat-card,.leader__ava-badge,.leader__points li
   body:has(main > section.tl-intro) .site-header.is-solid:not(.is-util-off)::after{box-shadow:none}
   body:has(main > section.tl-intro) .site-header.is-solid:not(.is-util-off)::before{opacity:0}
 }
-@media(max-width:600px){
-  .burger{width:44px;height:44px;justify-content:center;align-items:center}
-  .lang-toggle button{padding:4px 8px}
-  .util-search{padding:8px 12px}
-  .site-header.is-transparent .hdr-logo{transform:scale(1.2)}
-  .site-header .hdr-main{--hdr-pad:12px;--hdr-shrink:8px}
-  .site-header{--hdr-shrink-out:8px}
-}

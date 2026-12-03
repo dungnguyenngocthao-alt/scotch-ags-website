@@ -100,7 +100,3 @@ body :is(.hero-frame,.grade-bar,.intro__video,.dcard,.lv-card,.bento__tile,.nf-f
 @media (min-width:769px) and (max-width:1024px){
   body .lv-card{aspect-ratio:1/1;min-height:0}
 }
-@media(max-width:600px){
-  .lv-card{border-radius:16px;min-height:480px}
-  .lv-card__body{padding:0 20px 24px}
-}

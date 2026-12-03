@@ -167,14 +167,6 @@ body :is(.news__img,.nf-feat__img,.nf-item__img) img{border-radius:inherit}
   body.p-sub main :is(.th-hl__tag,.th-hl__p,.th-ap__intro p,.th-jhl .ln-hl__slide p,.th-jhl .ln-hl__slide p strong,.th-tile time,.th-ccas__card .th-p,.ln-card__q,.news__meta > *,.link-card__t small),
   body.p-sub :is(.th-dlg__copy p,.th-dlg__copy li){font-size:14px}
 }
-.nf-meta--sub{margin-top:8px}
-.nf-item__title,.nf-feat__title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;padding-bottom:.15em;margin-bottom:-.15em}
-@media(max-width:600px){
-  .why-grid,.outcome-grid,.quote-grid,.news-row,.awards__row,.philo__sets,.q6,.achievements__row{grid-template-columns:1fr}
-  .nf-item{grid-template-columns:112px minmax(0,1fr);gap:16px}
-  .nf-date{width:88px}
-  .nf-feat__img{border-radius:16px}
-}
 @media (max-width:600px){
   html body.p-sub main :is(.sca-p,.sca-alum p,.sca-news .news__meta,.sca-next .link-card__t small){font-size:14px;line-height:1.5}
 }

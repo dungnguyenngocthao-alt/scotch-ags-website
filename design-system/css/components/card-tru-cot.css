@@ -15,9 +15,9 @@
 .tl-card__copy{display:flex;flex-direction:column;padding:0}
 .tl-card__head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
 .tl-card__head .tl-card__tier{margin:0}
-.tl-card .tl-card__disc{width:56px;height:56px;padding:11px}
+.tl-card .tl-card__disc{width:56px;height:56px;padding:12px}
 .tl-card__over{margin:0;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-500)}
-.tl-card__disc{position:relative;z-index:1;display:grid;place-items:center;flex:none;width:64px;height:64px;padding:13px;border-radius:50%;box-shadow:none}
+.tl-card__disc{position:relative;z-index:1;display:grid;place-items:center;flex:none;width:64px;height:64px;padding:12px;border-radius:50%;box-shadow:none}
 .tl-card__disc .tl-pillar__ic{display:block;width:100%;height:100%;overflow:visible}
 .tl-stack__item--1 .tl-card__disc{background:var(--blue-500);color:#fff}
 .tl-stack__item--2 .tl-card__disc{background:var(--red-600);color:#fff}
@@ -51,7 +51,7 @@
 }
 @media (max-width:768px){
   .tl-stack{gap:16px}
-  .tl-card .tl-card__disc{width:36px;height:36px;padding:7px}
+  .tl-card .tl-card__disc{width:36px;height:36px;padding:8px}
   .tl-card__head{align-items:flex-start}
 }
 @media (max-width:600px){
@@ -75,6 +75,13 @@
   html body.p-sub main :is(.tl-hl__p,.eyebrow,.tl-rl__head .tl-p,.tl-card__vi,.tl-card__txt,.tl-how__lead,.tl-step__body .tl-p,
     .tl-shead .tl-p,.tl-qitem__t h3,.tl-qitem__t p,.tl-o1__col b,.tl-o1__col > span:last-child,.tl-close .rlp__lead,.tl-close__tag,
     .tl-next .link-card__t small){font-size:14px;line-height:1.5}
+}
+.tl-card .tl-card__disc{width:56px;height:56px;padding:11px}
+.tl-card__disc{position:relative;z-index:1;display:grid;place-items:center;flex:none;width:64px;height:64px;padding:13px;border-radius:50%;box-shadow:none}
+@media (max-width:768px){
+  .tl-stack{gap:16px}
+  .tl-card .tl-card__disc{width:36px;height:36px;padding:7px}
+  .tl-card__head{align-items:flex-start}
 }
 @media (max-width:600px){
   .tl-card__tier{margin-bottom:4px}

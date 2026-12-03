@@ -137,9 +137,3 @@
 @media (min-width:601px) and (max-width:1024px){
   .site-footer .sf-bottom{padding-top:24px;padding-bottom:28px}
 }
-@media(max-width:600px){
-  .sf-social a{width:40px;height:40px}
-  .field-row,.sf-grid,.sf-list--2col{grid-template-columns:1fr}
-  .sf-right .lead{padding:24px 20px 24px}
-  .sf-bottom{padding:24px 16px}
-}

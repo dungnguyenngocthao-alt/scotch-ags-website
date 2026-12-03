@@ -66,7 +66,4 @@ body :is(.rail,.rail__label,.corner__pin,.corner__text,.chat-fab__btn,.chat-fab_
 @media (hover:hover){
   body .intro__media:hover .intro__frame,body .intro__media2:hover .intro__video,body .leader__ava:hover .leader__ava-frame,body .chat-fab__btn:hover{box-shadow:var(--shadow-float)}
 }
-@media(max-width:600px){
-  .corner{display:none}
-}
 @keyframes corner-bob{0%,100%{transform:rotate(-45deg)}50%{transform:translateY(4px) rotate(-45deg)}}

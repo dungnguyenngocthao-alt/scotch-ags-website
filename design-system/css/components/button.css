@@ -160,9 +160,6 @@
   .tl-hl__copy > .btn{display:flex;width:100%;justify-content:center}
 }
 .bld-share__head .btn{flex:none}
-@media(max-width:600px){
-  .rlv__intro .btn{display:none}
-}
 @media (max-width:767px){
   .tq-campus__ctas .btn{flex:none;width:100%;justify-content:center}
 }
@@ -173,6 +170,8 @@ html body .cc-card__t .cc-card__go.btn{display:inline-flex;align-items:center;ga
   .lh-jump__card--brand .hpp-stat__ctas .btn{justify-content:center}
 }
 .hds-share__head .btn{flex:none}
+.ky-cta .btn-primary .i{transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.ky-cta .btn-primary:hover .i,.ky-cta .btn-primary:focus-visible .i{transform:rotate(45deg)}
 @media (max-width:1024px){
   .ky-cta .btn{padding:8px 16px;gap:8px}
   .ky-cta .btn .i{width:16px;height:16px}
@@ -186,9 +185,12 @@ html body .cc-card__t .cc-card__go.btn{display:inline-flex;align-items:center;ga
 .lh-cal__head .btn-sm.btn-icon{width:40px;height:40px}
 .lh-cal__head .btn[disabled]{opacity:.4}
 .th-ccas__card .nt-cta__btns .btn{margin-top:0}
+@media all and (max-width:767px){
+  .nt-cta__btns .btn{flex:1 1 100%;justify-content:center}
+}
 .sca-news__head .btn{flex:none}
-@media (max-width:1023px) and (orientation:portrait),(max-width:899px){
-  .tt-pk__nav .btn{display:none}
+@media (max-width:1024px){
+  .th-cca__text .btn{margin-top:16px}
 }
 #vi-sao .car-loop__nav .btn{border-color:var(--blue-900);color:var(--blue-900)}
 #vi-sao .car-loop__nav .btn:hover{background:var(--blue-900);border-color:var(--blue-900);color:#fff}

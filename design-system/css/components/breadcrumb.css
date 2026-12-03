@@ -28,6 +28,3 @@
 }
 .th-hl__head .breadcrumbs{margin-bottom:16px}
 .tl-hl__head .breadcrumbs{margin-bottom:16px}
-@media (max-width:1023px) and (orientation:portrait),(max-width:899px){
-  .tt-rx__head .breadcrumbs ol{justify-content:flex-start}
-}

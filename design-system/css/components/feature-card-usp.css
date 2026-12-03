@@ -232,16 +232,4 @@ body :is(.hero-frame,.grade-bar,.intro__video,.dcard,.lv-card,.bento__tile,.nf-f
 }
 .th-navy .diff-dot{background:rgba(255,255,255,.35)}
 .th-navy .diff-dot.is-active{background:var(--yellow-500)}
-@media(max-width:600px){
-  .why-card{padding:72px 24px 28px}
-  .why{--card-r:16px}
-  .why-grid,.outcome-grid,.quote-grid,.news-row,.awards__row,.philo__sets,.q6,.achievements__row{grid-template-columns:1fr}
-}
 .lh-uni__nav .why-progress{flex:0 0 auto}
-.tt-pk__nav .why-progress{flex:0 0 auto}
-@media (max-width:1023px) and (orientation:portrait),(max-width:899px){
-  .tt-pk__nav .why-progress{gap:8px}
-  .tt-pk__nav .why-progress i{position:relative;flex:none;width:10px;height:10px;border-radius:999px;background:rgba(255,255,255,.45);cursor:pointer;overflow:visible;transition:width .3s,background .3s}
-  .tt-pk__nav .why-progress i::after{content:'';position:absolute;inset:-12px -5px}
-  .tt-pk__nav .why-progress i.is-active{width:32px;background:#fff}
-}

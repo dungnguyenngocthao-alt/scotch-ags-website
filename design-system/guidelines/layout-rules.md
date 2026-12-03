@@ -22,7 +22,7 @@
 | Tablet 601–1024 | Mỗi section 40px trên / dưới / hai bên (trang con: giữ 0 ở mép tiếp giáp section cùng màu nền, như desktop); nội dung ↔ nội dung trong section tối đa 24px | `TABLET_CSS` |
 | Desktop ≥1025 | **Mọi trang: 56px** trên / dưới mọi section (giữ 0 ở mép tiếp giáp section cùng màu nền; section ngay sau hero trang chủ cộng thêm nửa thanh cấp học) | `PHONE_CSS` (khối desktop) |
 | Ngoại lệ | Hero / banner trang con, thanh chip, ticker, dải Rising Lion: bố cục riêng. Trang chủ: section đầu chừa thêm phần thanh chọn cấp học đè xuống (24 + độ đè trên mobile) | — |
-| Áp dụng | Mọi trang: trang chủ, Học phí & học bổng, Tham quan trường, Lắng nghe chia sẻ, Câu hỏi thường gặp, Tuyển sinh & nhập học, Đăng ký & liên hệ, Nhận brochure | — |
+| Áp dụng | Mọi trang: trang chủ, Học phí & học bổng, Tham quan trường, Lắng nghe chia sẻ, Câu hỏi thường gặp, Tuyển sinh & Nhập học, Đăng ký & liên hệ, Nhận brochure | — |
 
 ## Card · bo góc, viền, bóng
 

@@ -347,9 +347,6 @@ body.p-sub .lead--light .consent,body.p-sub .lead--light .consent span,body.p-su
 @media (prefers-reduced-motion:reduce){
   .bld-card,.bld-card .bld-ava .leader__ava-photo,.bld-card__btn .i{transition:none}
 }
-@media(max-width:600px){
-  .sf-right .lead{padding:24px 20px 24px}
-}
 @media (min-width:1025px){
   .lead.tq-form{margin:0}
 }

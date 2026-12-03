@@ -1,6 +1,8 @@
 # Nam Úc Scotch AGS: website (bản rút gọn)
 
-Bản HTML tĩnh của website mới trường Nam Úc Scotch AGS, CSS build bằng Tailwind CSS v4. Bản này chỉ gồm **Trang chủ** và các trang con của hai mục **Giới thiệu** và **Tuyển sinh**.
+Bản HTML tĩnh của website mới trường Nam Úc Scotch AGS, CSS build bằng Tailwind CSS v4. Bản này gồm **Trang chủ** và các trang con của ba mục **Giới thiệu**, **Tuyển sinh** và **Chương trình học**.
+
+Các thay đổi qua từng lần cập nhật ghi trong [CHANGELOG.md](CHANGELOG.md).
 
 | Mục | Trang | Đường dẫn |
 |---|---|---|
@@ -17,8 +19,14 @@ Bản HTML tĩnh của website mới trường Nam Úc Scotch AGS, CSS build b�
 | | Lắng nghe chia sẻ | `/lang-nghe-chia-se/` |
 | | Brochure | `/brochure/` |
 | | Đăng ký & Liên hệ | `/dang-ky-lien-he/` |
+| Chương trình học | Lộ trình học tập | `/lo-trinh-hoc-tap/` |
+| | Bậc Tiểu học | `/bac-tieu-hoc/` |
+| | Bậc THCS | `/bac-thcs/` |
+| | Bậc THPT · AGS Talent | `/bac-thpt/` |
+| | Chương trình Uni Prep | `/chuong-trinh-uni-prep/` |
+| | Hoạt động ngoại khóa CCA | `/chuong-trinh-ngoai-khoa/` |
 
-Các mục menu khác (Chương trình học, Thành tích học sinh, Đời sống học đường, Tin tức & Sự kiện) vẫn có trên menu, nhưng link trỏ về `#` vì các trang đó không nằm trong bản này.
+Các mục menu khác (Thành tích học sinh, Đời sống học đường, Tin tức & Sự kiện) vẫn có trên menu, nhưng link trỏ về `#` vì các trang đó không nằm trong bản này.
 
 ## Styleguide (chỉ để tham khảo)
 
@@ -40,7 +48,7 @@ Thư mục `design-system/` chứa tài liệu mà styleguide link tới:
 
 Khi code, dùng CSS thật của site trong `src/` (xem phần **Sửa CSS** bên dưới). Không lấy CSS của styleguide.
 
-Một số demo trong styleguide vốn nhúng từ các trang không có trong bản rút gọn này (Bậc Tiểu học, THPT, Hoạt động ngoại khóa, Lộ trình học tập). Ở những chỗ đó, styleguide hiện một ô ghi chú thay cho demo.
+Nếu một demo trong styleguide nhúng từ trang không có trong bản rút gọn này, styleguide hiện một ô ghi chú thay cho demo. Từ khi có mục Chương trình học, mọi demo đều hiện đủ.
 
 ## Chạy thử
 

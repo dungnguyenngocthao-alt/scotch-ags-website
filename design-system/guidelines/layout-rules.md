@@ -40,6 +40,10 @@
 | Bóng · nghỉ | `0 4px 14px rgba(0,35,67,.06)` — card trắng có viền ở trạng thái thường | `--shadow-card` |
 | Bóng · nổi | `0 8px 24px rgba(4,42,97,.08)` — hover của card, video / ảnh cần tách khỏi nền | `--shadow-default` |
 | Bóng · đè lên | `0 20px 48px rgba(0,35,67,.16)` — khối nằm đè lên ảnh hoặc mép section: khung hero, thanh chọn cấp học, form footer, nhãn trên ảnh Rising Lion, thẻ trích dẫn highlight | `--shadow-float` |
+| Bóng · thẻ nhấc | `0 2px 4px rgba(0,35,67,.08), 0 12px 24px rgba(0,35,67,.12)` — thẻ chính sách / thẻ chọn trên nền xanh nhạt (Bậc học) | `--shadow-raised` |
+| Bóng · hộp thoại | `0 24px 64px rgba(0,20,40,.25)` — popup hồ sơ (Ban lãnh đạo, Wall of Fame, Bậc học) | `--shadow-dialog` |
+| Bóng · video nổi bật | `0 24px 60px rgba(0,20,40,.45)` — khung video highlight trên nền tối (Triết lý, Bậc học) | `--shadow-media` |
+| Hover · nút mũi tên đỏ | `0 4px 12px rgba(241,71,103,.35)` — nút ↗ của card chuyển đỏ khi hover (cấp học, Lộ trình, Tham quan) | `--shadow-go` |
 | Hover · card trắng | Card có viền (chọn lớp, Hồ sơ năng lực, ý Chủ tịch, link card, card video, bước nộp hồ sơ): bóng lên một bậc `--shadow-card → --shadow-default`, viền đậm lên `Blue/blue-100` (bước nộp hồ sơ, Hồ sơ năng lực: nền và viền vàng; chọn lớp, link card: nền `Blue/blue-500`) | `--shadow-default` |
 | Hover · card màu / ảnh có link | Card 4 điều, card cấp học, Dấu ấn học thuật, thẻ cơ sở: `--shadow-float` + nhấc **4px**; ảnh trong card zoom 1.05. Khung video giới thiệu, ảnh Chủ tịch, nút chat: `--shadow-float` | `--shadow-float` |
 | Hover · ảnh không phải card | Ô ảnh Đời sống, ảnh tin, ô ảnh cơ sở, video highlight, card Rawr, testimonial: không đổi bóng, chỉ zoom ảnh | — |

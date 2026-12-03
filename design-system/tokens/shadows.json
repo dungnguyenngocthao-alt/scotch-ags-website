@@ -28,7 +28,7 @@
     }
   },
   "system": {
-    "$note": "Three shadow levels in use on every page (styleguide › Layout › Card). Overrides the observedOnly values above.",
+    "$note": "Three main shadow levels + four role shadows (2026-12-03) in use on every page (styleguide › Layout › Card). Overrides the observedOnly values above.",
     "card": {
       "token": "--shadow-card",
       "css": "0px 4px 14px rgba(0,35,67,0.06)",
@@ -43,6 +43,26 @@
       "token": "--shadow-float",
       "css": "0px 20px 48px rgba(0,35,67,0.16)",
       "use": "Over a photo or a section edge: hero frame, grade bar, footer form, labels on photos; hover of coloured / photo cards (+ lift 4px)"
+    },
+    "raised": {
+      "token": "--shadow-raised",
+      "css": "0 2px 4px rgba(0,35,67,.08),0 12px 24px rgba(0,35,67,.12)",
+      "use": "Policy / pick cards on a light-blue band (programme pages)"
+    },
+    "dialog": {
+      "token": "--shadow-dialog",
+      "css": "0 24px 64px rgba(0,20,40,.25)",
+      "use": "Profile pop-ups (Ban lãnh đạo, Wall of Fame, programme pages)"
+    },
+    "media": {
+      "token": "--shadow-media",
+      "css": "0 24px 60px rgba(0,20,40,.45)",
+      "use": "Highlight video frame on a dark band"
+    },
+    "go": {
+      "token": "--shadow-go",
+      "css": "0 4px 12px rgba(241,71,103,.35)",
+      "use": "Red ↗ button of a card on hover"
     },
     "none": "Photos, coloured cards, cards on dark sections. Exception: the certificate keeps its paper shadow.",
     "border": "White card on a white / light section: 1px Blue/blue-50 (#E6EEF5); coloured, photo and dark-section cards: no border"

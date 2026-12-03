@@ -13,7 +13,7 @@ body :is(.leader__points li,.rawr-card,.ln-card__btn,.hpp-step__body,.lead--ligh
 .ln-card.is-new{animation:hpp-in .4s ease both}
 .ln-card__btn{display:flex;flex-direction:column;gap:16px;width:100%;height:100%;padding:0;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer}
 body .ln-grid .ln-card__btn,body .ln-grid .ln-card__btn:hover{border:0;border-radius:0;box-shadow:none;background:none}
-.ln-card__media{position:relative;display:block;aspect-ratio:16/9;border-radius:var(--r-form);overflow:hidden;background:var(--blue-50);box-shadow:0 4px 14px rgba(0,35,67,.06)}
+.ln-card__media{position:relative;display:block;aspect-ratio:16/9;border-radius:var(--r-form);overflow:hidden;background:var(--blue-50);box-shadow:var(--shadow-card)}
 .ln-card__media img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}
 .ln-card__play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;transition:background .25s,color .25s,box-shadow .25s}
 .ln-card__play .i{margin-left:4px}
@@ -55,4 +55,5 @@ body .ln-grid .ln-card__btn,body .ln-grid .ln-card__btn:hover{border:0;border-ra
 @media (max-width:600px){
   .ln-grid{grid-template-columns:1fr;gap:24px}
 }
+.ln-card__media{position:relative;display:block;aspect-ratio:16/9;border-radius:var(--r-form);overflow:hidden;background:var(--blue-50);box-shadow:0 4px 14px rgba(0,35,67,.06)}
 @keyframes hpp-in{from{opacity:0;transform:translateY(8px)}}

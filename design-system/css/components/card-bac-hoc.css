@@ -39,7 +39,7 @@
 .lv-card::after{background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.5) 60%,rgba(0,0,0,.85) 100%)}
 .lv-card__head{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .lv-card__go{flex:none;transition:transform .25s,background .25s,color .25s,border-color .25s}
-.lv-card:hover .lv-card__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:0 4px 12px rgba(241,71,103,.35);transform:rotate(45deg)}
+.lv-card:hover .lv-card__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:var(--shadow-go);transform:rotate(45deg)}
 @media (max-width:600px){
   .lv-card__go{width:40px;height:40px}
 }
@@ -100,3 +100,4 @@ body :is(.hero-frame,.grade-bar,.intro__video,.dcard,.lv-card,.bento__tile,.nf-f
 @media (min-width:769px) and (max-width:1024px){
   body .lv-card{aspect-ratio:1/1;min-height:0}
 }
+.lv-card:hover .lv-card__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:0 4px 12px rgba(241,71,103,.35);transform:rotate(45deg)}

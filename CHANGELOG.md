@@ -2,6 +2,20 @@
 
 Ghi lại những gì thay đổi qua mỗi lần cập nhật repo, để dev biết cần cập nhật gì khi đã lấy code bản trước. Mới nhất ở trên cùng.
 
+## 2026-12-03 (4): gom shadow và màu về token
+
+Giao diện gần như không đổi: các token mới giữ đúng giá trị cũ.
+
+- **Token shadow mới** trong `src/theme.css`, có ghi trong `styleguide.html` (bảng Viền & bóng) và `design-system/tokens/shadows.json`:
+  - `--shadow-raised`: thẻ chính sách / thẻ chọn ở các trang Bậc học
+  - `--shadow-dialog`: popup hồ sơ (Ban lãnh đạo, Wall of Fame, Bậc học)
+  - `--shadow-media`: khung video highlight trên nền tối
+  - `--shadow-go`: nút ↗ đỏ của card khi hover
+- **Shadow viết tay trùng token có sẵn** chuyển sang `--shadow-card` / `--shadow-float`. `0 8px 24px` và `0 6px 24px rgba(0,35,67,.08)` chuyển sang `--shadow-default` (khác sắc xanh rất nhẹ).
+- **Màu:** bỏ các giá trị fallback ngoài bảng màu trong `var(--neutral-40,#6b7280)`, `var(--neutral-95,#eef0f3)`, `var(--blue-10,#f2f6fb)`, `var(--neutral-90,#e5e5e5)`. Các fallback này vốn không được dùng vì token luôn có.
+- **Chấm carousel môn học** (Bậc học): `#c9d6e6` đổi sang `--blue-100`, giống chấm của mọi carousel khác (đậm hơn một chút).
+- **CSS:** chạy lại `npm run build` (CSS build trong `assets/css/`).
+
 ## 2026-12-03 (3): hero trang chủ có scroll trigger
 
 Chỉ đổi JS inline cuối trang (đoạn script dùng chung), không đổi CSS hay HTML.

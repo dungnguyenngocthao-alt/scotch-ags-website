@@ -117,5 +117,8 @@ html body #tpW8.car-loop.car-loop{--per:1}
   .sca-alumni__grid.car-loop.car-loop{--per:1;--pad:0px;--w:min(260px, calc(100vw - 96px));width:auto;margin-inline:calc(50% - 50vw)}
   .sca-alumni__grid.car-loop > .is-snap{scroll-snap-align:center}
 }
+@media (max-width:1024px){
+  html body .tp-wa .tp-wa__media.car-loop.car-loop{padding-top:16px;padding-bottom:40px;margin-top:-16px;margin-bottom:-32px}
+}
 #vi-sao .car-loop__nav .btn{border-color:var(--blue-900);color:var(--blue-900)}
 #vi-sao .car-loop__nav .btn:hover{background:var(--blue-900);border-color:var(--blue-900);color:#fff}

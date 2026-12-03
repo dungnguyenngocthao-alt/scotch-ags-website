@@ -76,7 +76,7 @@
   --serif:'Scotch Young Serif',Georgia,'Times New Roman',serif;
   --sans:'SVN-Apercu Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
   --r-input:4px;--r-button:8px;--r-form:16px;--r-feature:24px;--r-pill:99px;
-  --shadow-card:0px 4px 14px rgba(0,35,67,0.06);--shadow-float:0px 20px 48px rgba(0,35,67,0.16);
+  --shadow-card:0px 4px 14px rgba(0,35,67,0.06);--shadow-raised:0 2px 4px rgba(0,35,67,.08),0 12px 24px rgba(0,35,67,.12);--shadow-dialog:0 24px 64px rgba(0,20,40,.25);--shadow-media:0 24px 60px rgba(0,20,40,.45);--shadow-go:0 4px 12px rgba(241,71,103,.35);--shadow-float:0px 20px 48px rgba(0,35,67,0.16);
   --shadow-default:0px 8px 24px rgba(4,42,97,0.08);
 }
 ::selection{background:rgba(0,83,159,.15);color:var(--neutral-10)}
@@ -1660,6 +1660,10 @@ body{overflow-x:clip}
       <tr><td>Bóng · nghỉ</td><td><code>0 4px 14px rgba(0,35,67,.06)</code> — card trắng có viền ở trạng thái thường</td><td class="cls"><code>--shadow-card</code></td></tr>
       <tr><td>Bóng · nổi</td><td><code>0 8px 24px rgba(4,42,97,.08)</code> — hover của card, video / ảnh cần tách khỏi nền</td><td class="cls"><code>--shadow-default</code></td></tr>
       <tr><td>Bóng · đè lên</td><td><code>0 20px 48px rgba(0,35,67,.16)</code> — khối nằm đè lên ảnh hoặc mép section: khung hero, thanh chọn cấp học, form footer, nhãn trên ảnh Rising Lion, thẻ trích dẫn highlight</td><td class="cls"><code>--shadow-float</code></td></tr>
+      <tr><td>Bóng · thẻ nhấc</td><td><code>0 2px 4px rgba(0,35,67,.08), 0 12px 24px rgba(0,35,67,.12)</code> — thẻ chính sách / thẻ chọn trên nền xanh nhạt (Bậc học)</td><td class="cls"><code>--shadow-raised</code></td></tr>
+      <tr><td>Bóng · hộp thoại</td><td><code>0 24px 64px rgba(0,20,40,.25)</code> — popup hồ sơ (Ban lãnh đạo, Wall of Fame, Bậc học)</td><td class="cls"><code>--shadow-dialog</code></td></tr>
+      <tr><td>Bóng · video nổi bật</td><td><code>0 24px 60px rgba(0,20,40,.45)</code> — khung video highlight trên nền tối (Triết lý, Bậc học)</td><td class="cls"><code>--shadow-media</code></td></tr>
+      <tr><td>Hover · nút mũi tên đỏ</td><td><code>0 4px 12px rgba(241,71,103,.35)</code> — nút ↗ của card chuyển đỏ khi hover (cấp học, Lộ trình, Tham quan)</td><td class="cls"><code>--shadow-go</code></td></tr>
       <tr><td>Hover · card trắng</td><td>Card có viền (chọn lớp, Hồ sơ năng lực, ý Chủ tịch, link card, card video, bước nộp hồ sơ): bóng lên một bậc <code>--shadow-card → --shadow-default</code>, viền đậm lên <code>Blue/blue-100</code> (bước nộp hồ sơ, Hồ sơ năng lực: nền và viền vàng; chọn lớp, link card: nền <code>Blue/blue-500</code>)</td><td class="cls"><code>--shadow-default</code></td></tr>
       <tr><td>Hover · card màu / ảnh có link</td><td>Card 4 điều, card cấp học, Dấu ấn học thuật, thẻ cơ sở: <code>--shadow-float</code> + nhấc <b style="font-weight:500">4px</b>; ảnh trong card zoom 1.05. Khung video giới thiệu, ảnh Chủ tịch, nút chat: <code>--shadow-float</code></td><td class="cls"><code>--shadow-float</code></td></tr>
       <tr><td>Hover · ảnh không phải card</td><td>Ô ảnh Đời sống, ảnh tin, ô ảnh cơ sở, video highlight, card Rawr, testimonial: không đổi bóng, chỉ zoom ảnh</td><td class="cls">—</td></tr>

@@ -68,6 +68,10 @@
   --shadow-hover: 0 4px 12px rgba(255,202,56,.35);
   --shadow-hover-blue: 0 4px 12px rgba(0,83,159,.2);
   --shadow-card: 0px 4px 14px rgba(0,35,67,0.06);
+  --shadow-raised: 0 2px 4px rgba(0,35,67,.08),0 12px 24px rgba(0,35,67,.12);
+  --shadow-dialog: 0 24px 64px rgba(0,20,40,.25);
+  --shadow-media: 0 24px 60px rgba(0,20,40,.45);
+  --shadow-go: 0 4px 12px rgba(241,71,103,.35);
   --shadow-float: 0px 20px 48px rgba(0,35,67,0.16);
   --shadow-default: 0px 8px 24px rgba(4,42,97,0.08);
   /* phone ≤600 · tablet sm–lg (601–1024) · desktop lg+ (≥1025), same as the pages' media queries */

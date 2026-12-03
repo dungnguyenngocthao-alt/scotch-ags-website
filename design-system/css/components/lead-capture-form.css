@@ -197,7 +197,7 @@
 .leader__role::after{content:'';position:absolute;left:0;bottom:0;width:56px;height:4px;border-radius:2px;background:var(--yellow-500)}
 .leader .leader__points{margin-top:28px;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .leader .leader__points li{position:relative;gap:12px;padding:20px 20px 22px;border-radius:16px;background:#fff;
-  box-shadow:0 4px 14px rgba(0,35,67,.06);border:1px solid var(--blue-50);
+  box-shadow:var(--shadow-card);border:1px solid var(--blue-50);
   transition:background .3s ease,box-shadow .3s ease,transform .3s cubic-bezier(.22,1,.36,1),border-color .3s}
 .leader .leader__points li:hover{background:var(--yellow-50);border-color:var(--yellow-200);transform:translateY(-4px)}
 .leader .leader__points h3,.leader .leader__points p{transition:color .3s}
@@ -376,6 +376,9 @@ body.p-sub .lead--light .consent,body.p-sub .lead--light .consent span,body.p-su
     .hds-next .link-card__t small){font-size:14px;line-height:1.5}
 }
 .tcm-letter .tcm-ava .leader__ava-photo{width:var(--w);bottom:var(--b)}
+.leader .leader__points li{position:relative;gap:12px;padding:20px 20px 22px;border-radius:16px;background:#fff;
+  box-shadow:0 4px 14px rgba(0,35,67,.06);border:1px solid var(--blue-50);
+  transition:background .3s ease,box-shadow .3s ease,transform .3s cubic-bezier(.22,1,.36,1),border-color .3s}
 body.p-atl main section:not(.o-scope) :is(h2,h3,.h2,.intro__accent,.stat-card__num,.tp-tb__name,.leader__ava-name,.tp-run__lab b,.tp-tm .tp-run__lab b),
 body.p-atl .atl-groups__h,body.p-atl .atl-groups__h b{font-weight:700}
 @media all and (min-width:1024px){

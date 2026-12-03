@@ -22,7 +22,7 @@
 .lt-pc:has(.lt-pc__link:focus-visible){outline:3px solid var(--blue-200);outline-offset:3px}
 .lt-pc__go{flex:none;pointer-events:none;transition:transform .25s,background .25s,color .25s,border-color .25s,box-shadow .25s}
 @media all and (min-width:768px){
-  .lt-pc:hover .lt-pc__go,.lt-pc:has(.lt-pc__link:focus-visible) .lt-pc__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:0 4px 12px rgba(241,71,103,.35);transform:rotate(45deg)}
+  .lt-pc:hover .lt-pc__go,.lt-pc:has(.lt-pc__link:focus-visible) .lt-pc__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:var(--shadow-go);transform:rotate(45deg)}
 }
 @media all and (min-width:768px){
   .lt-pc:hover{box-shadow:var(--shadow-default);transform:translateY(-2px)}
@@ -53,7 +53,7 @@
 .lt8__front .lt-pc__img{transition:transform .6s cubic-bezier(.22,1,.36,1)}
 .lt8__col:is(:hover,:has(:focus-visible)) .lt8__card{transform:translateY(-2px);box-shadow:var(--shadow-default)}
 .lt8__col:is(:hover,:has(:focus-visible)) .lt8__front .lt-pc__img{transform:scale(1.06)}
-.lt8__col:is(:hover,:has(:focus-visible)) .lt-pc__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:0 4px 12px rgba(241,71,103,.35);transform:rotate(45deg)}
+.lt8__col:is(:hover,:has(:focus-visible)) .lt-pc__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:var(--shadow-go);transform:rotate(45deg)}
 .lt8__front .lt-pc__body{transition:opacity .5s var(--ease),transform .7s var(--ease)}
 .lt8__col{display:flex;flex-direction:column;gap:16px;min-width:0;transition:opacity .4s}
 .lt8__pts{flex:1;align-self:stretch;width:100%;box-sizing:border-box;margin:0;padding:20px 20px;border-radius:var(--r-form);background:#fff;box-shadow:var(--shadow-card);list-style:none;transition:background .4s,box-shadow .4s}
@@ -104,7 +104,7 @@
 .lt9__c{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 .lt9__c .lt-pc{grid-row:auto;aspect-ratio:1 / 1}
 @media all and (min-width:768px){
-  .lt9__c:hover .lt-pc__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:0 4px 12px rgba(241,71,103,.35);transform:rotate(45deg)}
+  .lt9__c:hover .lt-pc__go{background:var(--red-400);border-color:var(--red-400);color:#fff;box-shadow:var(--shadow-go);transform:rotate(45deg)}
 }
 @media all and (min-width:768px){
   .lt9__c:hover .lt-pc__img{transform:scale(1.06)}

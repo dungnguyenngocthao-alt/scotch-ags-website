@@ -82,7 +82,7 @@
   --sans:'SVN-Apercu Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
 
   --r-input:4px;--r-button:8px;--r-form:16px;--r-feature:24px;--r-pill:99px;
-  --shadow-card:0px 4px 14px rgba(0,35,67,0.06);--shadow-float:0px 20px 48px rgba(0,35,67,0.16);
+  --shadow-card:0px 4px 14px rgba(0,35,67,0.06);--shadow-raised:0 2px 4px rgba(0,35,67,.08),0 12px 24px rgba(0,35,67,.12);--shadow-dialog:0 24px 64px rgba(0,20,40,.25);--shadow-media:0 24px 60px rgba(0,20,40,.45);--shadow-go:0 4px 12px rgba(241,71,103,.35);--shadow-float:0px 20px 48px rgba(0,35,67,0.16);
   --shadow-default:0px 8px 24px rgba(4,42,97,0.08);
 }
 ::selection{background:rgba(0,83,159,.15);color:var(--neutral-10)}
